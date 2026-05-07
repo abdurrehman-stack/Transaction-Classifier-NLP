@@ -1,5 +1,7 @@
 # Customer Spending Category Classifier
-**Task ID:** ML-1 | **Intern Task** | Teyzix Core Internship
+<img width="1482" height="730" alt="per_class_f1" src="https://github.com/user-attachments/assets/44ffffc7-91ad-492a-ade2-3f8cc4d30045" />
+<img width="1332" height="732" alt="model_comparison" src="https://github.com/user-attachments/assets/2267eaa9-f1aa-419c-b9af-b53f1cf163d3" />
+<img width="1507" height="1332" alt="confusion_matrix" src="https://github.com/user-attachments/assets/ee04df9f-417c-4c7b-b100-4a7bdf905182" />
 
 ## Overview
 ML text classifier that predicts spending categories from financial transaction descriptions. Eliminates manual expense tagging in personal finance apps.
